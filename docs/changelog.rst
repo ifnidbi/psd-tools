@@ -4,6 +4,9 @@ Changelog
 1.29.0 (unreleased)
 -------------------
 
+- [api] Add ``GradientFill.interpolation_method`` (``Classic``, ``Perceptual``, ``Linear`` or
+  ``Smooth``), readable and settable. ``composite()`` does not yet follow it on fill layers.
+  (#1345)
 - [fix] ``PatternOverlay.linked`` now reads Photoshop's ``Algn`` flag (defaulting to ``True``
   when absent) instead of ``Lnkd``, while keeping ``Lnkd`` for ``Stroke``. (#1344, #1346)
 - [fix] The ``aligned`` property of gradient and pattern overlays and ``Stroke.linked`` now
